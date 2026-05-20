@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.csv
+!hosting.example.csv
+hosting.csv
+dominios.txt
+credentials.local.json
+credentials.json
+token.local.json
+token.json
+calendar_sync.local.json
+calendar_sync.json
+.DS_Store
+.idea/
+.env.local
+.env

@@ -1,0 +1,3 @@
+clave,nombre,proveedor,vencimiento,origen,notas
+hosting:servidor-principal,Servidor principal,Hostinger,2026-09-15,manual,Plan de hosting principal
+hosting:tienda-roller,Tienda Roller AWS,AWS,2026-11-01,manual,Revisar renovación de infraestructura

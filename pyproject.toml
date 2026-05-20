@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dominios"
+version = "0.1.0"
+description = "Script para auditar vencimientos de dominios via WHOIS."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "python-whois>=0.9,<1.0",
+    "google-api-python-client>=2.170,<3.0",
+    "google-auth-httplib2>=0.2.0,<1.0",
+    "google-auth-oauthlib>=1.2.0,<2.0",
+    "python-dotenv>=1.0.1",
+]
+
+[tool.setuptools]
+py-modules = ["google_calendar", "procesar"]
+
