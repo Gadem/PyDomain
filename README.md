@@ -76,3 +76,7 @@ Usa `credentials.example.json` y `.env.example` como base para crear tus archivo
 - El calendario usado por defecto se llama `Renovación de activos`.
 - Si ya existe un evento del activo, el script lo actualiza si cambia la fecha.
 - Los recordatorios por defecto son a 30, 15 y 7 dias antes.
+
+## Licencia
+
+GPL-3.0
